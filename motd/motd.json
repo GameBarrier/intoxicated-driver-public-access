@@ -3,9 +3,9 @@
 
     "motd_list": [
         {
-            "title": "It's summer time!!!",
-            "description": "The Summer event is now live! Earn Double XP, enjoy all maps being overhauled and unlock a free limited time cosmetic by completing a challenge!",
-            "image": "https://github.com/GameBarrier/intoxicated-driver-public-access/blob/main/motd/images/SummerUpdateDoubleXp.png?raw=true",
+            "title": "It's winter time!!!",
+            "description": "The Christmass event is now live! Earn Double XP, enjoy all maps being overhauled and unlock a free limited time cosmetic by completing a challenge!",
+            "image": "https://github.com/GameBarrier/intoxicated-driver-public-access/blob/main/motd/images/winter2_2.png?raw=true",
             "buttons": [
                 {
                     "text": "Join Discord!",
@@ -16,8 +16,8 @@
         },
         {
             "title": "Double XP!",
-            "description": "The Summer event is now live! Enjoy leveling up and earning those level rewards!",
-            "image": "https://github.com/GameBarrier/intoxicated-driver-public-access/blob/main/motd/images/SummerUpdate.png?raw=true",
+            "description": "The Christmass event is now live! Enjoy leveling up and earning those level rewards!",
+            "image": "https://github.com/GameBarrier/intoxicated-driver-public-access/blob/main/motd/images/winter2_1.png?raw=true",
             "buttons": [
                 {
                     "text": "Join Discord!",
