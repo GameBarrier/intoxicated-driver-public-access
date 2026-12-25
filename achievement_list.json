@@ -2,174 +2,174 @@
     "achievements":{
         "Wins": {
             "wins_1": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/88d9960854c0b50ac90ebb5cd8f65819ae5f1333.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/65389ba5869d3304cc72aef8f6051cfd1eed936b.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/caeb3ce5df4fa8feef7a21f719b2513bf92ac574.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/e42cb8f588c2635238a84a43f435f4ff92f0940e.jpg"
             },
             "wins_10": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/f531dc4cafd320527285d2c46903a8ab15dd7291.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/ff8f61eadc5123213c8241dbd70d1f403a5a97d0.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/ec4cf79966feb84395293b30171ab6f7197b6576.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/98d97e4337275e8110466a483d7e0ad94c081f2c.jpg"
             },
             "wins_20": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/0dcbc0bea45a6d9490a0a355544eb8064ba2bc0c.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/2e0cea9fb963c0f1224c55cd2693f66f632d3047.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/d599b092e0bd1c1ca7e74cc04ccfade5e5251f60.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/6c6070614d414a0428f6bbb2f153c1710158e8a1.jpg"
             },
             "wins_30": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/86d18d4605f017c62db094736299a5430b173858.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/1eaf0daefa2db6708d2643d4f4b2d2826c2be1a6.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/d4a69cb9a8248971e783dd00db387ee5f804bd25.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/0f387bcf60f842c25cf0afd4f6888a73211f3329.jpg"
             },
             "wins_40": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/772feaa69c2a3bb645b47114e38e9a1d361f2832.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/d826e936b43c1df1ab51ffeb03ab8c0f4645d078.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/27eddcc2362e48d179da43b119350ab484ad0f33.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/26054afaa832f2230d39333665bdeb80e94d650f.jpg"
             },
             "wins_50": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/4c40c5e0f9c2866270df77fe9a20c9df60a9f72c.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/12177bab1ccd1b5d1f29781d133281252a1f0d4b.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/b70bd20f5c7f41cf3f8eafa5b070def331f95823.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/2c3603874aa556e986dfe3e886d2d964dc2cc6c9.jpg"
             },
             "wins_60": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/d08e1a39d1404633184e610e2473bcef36331bfb.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/6628fd13a449b6506f3191a9e46fcc8565fc5834.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/5d337b91cc16a10d1faf987cebc812f92250da5c.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/7d1c9673ed9b55bdf8b4d5e7babcbe44a687a7db.jpg"
             },
             "wins_70": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/d019ebfe32438f2cb657825b397b3c21116d438d.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/4a352ee606d763eab604b6217fe7ed60079780e9.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/efa71429c88d00ae2d2958a480572a4259708e7b.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/2ed82b66eaa6375e63643f2adf80294f8fcfdd99.jpg"
             },
             "wins_80": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/7702bd8d060d953ca62d38fbda6ecaa212bb5650.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/95be9757cf4f3c1c54e2188a1997273035487360.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/df58e8f4be521395b1015811a72ec63232e1ef93.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/e95348763def1365be60e99eca889549fc87cfe2.jpg"
             },
             "wins_100": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/2c600ce8f6309ff62786c80e5046c0957bd1a9ed.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/cdd6228252bd88896fd9d182a5f9d8127e1605f7.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/c8ae889269d0f4ab67d28985ca58b328e1eb6b2a.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/cea625acf0e8ab604d3d38a489068571839f3271.jpg"
             }
         },
         "Leveling": {
             "reach_level_10": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/2f227773b2cc61b9c50e7dc85fa3751edfbd30e6.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/b0a88dbe657790618c47bda035c26e5ddff9c107.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/2dce652d8beec20ff412c0b60c53a304e0007dc7.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/9021de3ceb8587eb90a51945cb62cdc7955bbeb4.jpg"
             },
             "reach_level_20": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/95d2113f80ec6555312b872855a5ec1ba00b5ea7.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/639df5e2db96c6d8941d68bea7d033ca59fd7999.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/3cfd49603f7b8aac9e5ce566eef92f5c9d95fda4.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/a4ab6492795238bb251e2f0b448f844e284668db.jpg"
             },
             "reach_level_30": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/0b1795dc2729a25988ad38da995d96d91fbd16f8.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/8b0ac70ddc90841a30d360498b36a2df1d44ad52.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/28c610515fcba9b1262cdec0b8de78bde8e99815.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/dce8be995b7b4eb312a11c6ba4abe1f60bff8683.jpg"
             },
             "reach_level_40": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/eab79fc92d2d8ba22cce9864554ee1f7d8c9b99a.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/26872b99117936398f543ac8100daf719d1ef1e8.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/482f02f0f0a9ae8b59a2379f3c79afa9c14b2f5f.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/ac24302d6399c7136c16925229d0405d395a86c6.jpg"
             },
             "reach_level_50": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/11540b4788acb7e115ac476efcafdd0f41065b0d.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/f0b0dc518184b82acab5ab318bf9694ed974a8d1.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/4d7ae6ff411fd28d85ad87c99e3a0b48102231a8.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/5322ce2052cd838bc828d2f66685d3440866724c.jpg"
             },
             "reach_level_60": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/5a6c1cb65e5d0a2f89d1820c762c2dfd611000e6.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/6123713179262e4129c80f446679aeabf8dd1238.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/9fb9c7c6544042483d858a477f0771da5c9615dd.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/d4e874c92172bfe83cb41f8951c8dd87dbf0d1e6.jpg"
             },
             "reach_level_70": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/e56b1f2a4e61e3139a34cd997fcaa13e71e2e0c7.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/608cc03f21533262d0da52c69a63eb374762504f.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/d7c57962d333b9c1a31ffc74ceb58467389de07e.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/173122a40a0a6bbb9ccfc29b9f2313b505d1052f.jpg"
             },
             "reach_level_80": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/cdad6b4f962a2408d207bf601df0a1cf03ebef93.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/8541847f7d759f33c4063d8d031aa23c61e88244.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/c535987f79de69fdb61af71a450f19f527e8e01b.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/cf1923c90bd3dfc1516b61af4646479d1f172524.jpg"
             },
             "reach_level_90": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/301eb2db40f3417cd406ec1aa0814ca6f3ee2ee4.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/32e2fa309086557ad681cfd3361ab7366830d830.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/f22ee716a6038ef0ff438f4f3064578172525689.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/cc2fd9ccba1634388fafd282dc91bdfa71cdcc49.jpg"
             },
             "reach_level_100": {
-                "icon_unlocked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/fea3ac33617d079d38f1d0f0cef606e33374f6ed.jpg",
-                "icon_locked": "https://cdn.cloudflare.steamstatic.com/steamcommunity/public/images/apps/2701080/5fd96f514badd005876a507f3fe914cd56c71223.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/ad0f77ab4e91fdafc1c43b6c3f99553493f97e9a.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/b59161821e1cca7e9ec0121fc83a7164f1f89d06.jpg"
             }
         },
         "Traveling": {
             "travel_distance_5km": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/b244dfbdaaf7ea5fa1f2246490c31c87e4582c7b.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/34397c26b760549fc5ac843b445c3a280b1004c7.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/9d29e3f87b7bee7da7ebba0a828d6e5a82386746.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/58141217e7efd9bd3217e480eb2283eed5f83e9c.jpg"
             },
             "travel_distance_15km": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/ae5882166946c5301f9824ac9e2f3e6be00390e9.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/e315695aca0a212ce7de19679b03a745060ea396.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/20f9f5e9bcfda21bd67d3d4818b5b1554d3fb024.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/d6d2c559b570c97db73be9e6c639d08e43d1d78d.jpg"
             },
             "travel_distance_30km": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/2044d4e36e3f15d8e9b3b5c71eed087d7c5f73c6.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/480e1ab5bd9725e7864c8e7235b6928fc08ed45e.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/c70c5e71c8584eedd6607465eca3c000ac2984dd.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/2fd8e21203d58fd70ea13d49f5040c18b32ee2b8.jpg"
             },
             "travel_distance_60km": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/9bd66255b36735a9c79ffcb3d1f44fdb355d71b6.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/fdfed6289356ba7a12ba1d2d4b2a39d4fe47e4dc.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/39e8611d13e00f892f71074fb315d72afb33b879.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/24dd9c1705abbba6faec06ccafd65f3d2f164623.jpg"
             },
             "travel_distance_100km": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/e3c743b85628a26bf5583fdf083b767012c53248.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/2abfb1062430a37d600127ee2f103bf6e840e87f.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/8fa7f47165bde8611a00932afce4aaea05fb8c2f.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/02065fb9bd0f3a7e67ee17ee133f0aeb02494bb7.jpg"
             }
         },
         "Games played": {
             "games_played_20": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/9a4e50c6b47b0761c3bb18d7132b8eb4e74a22ea.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/ccdd0e80842d2777dd2e8e6c3e9dcade22cc457e.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/c2f871d07dbf76c61a84ed6ac1105c344ab110a3.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/28d9775c547b728afb1e84916991f069f11db554.jpg"
             },
             "games_played_40": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/65b49f7eb7e99f45c96b0096189ced776e83c9e2.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/7b3720ee3141c66df057faf15bf91330471db8cd.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/2c2d08ffcdfde8611ada15bb6c0700cea8cc4cd8.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/ba5372670d785516080393a642251f0d9f54c071.jpg"
             },
             "games_played_60": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/82921304607aba20cd21752aa962976cb14702f8.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/36c77b4e8c189e02af460d375457818b2927187e.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/19d699a9375d27c25d377aea2f5f6f4439a2d18e.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/04949aa95aad07d1b24da0fe53a668a4de7ed8b3.jpg"
             },
             "games_played_80": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/e6ec336bed6b5d31809b06afe808dc54a6d4a2ed.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/dec01fdf95b25b468555037e04178ac1a65ec3e2.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/2440c3d55060221cff41ce5c46d9af2b5f79151f.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/03881e3e805a7dcb5b8f5b8dec96e8228bc24974.jpg"
             },
             "games_played_100": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/bed38fec556573ad6a874f160c046d2f7188e725.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/932891275bf8e1c6c821c90244ed2fb1d63e9e52.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/4a01ea98824fbbb612f4470c452a2c56a454dd71.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/80aa88eed9de123f48d50ab434b6ac766ca5c30a.jpg"
             }
         },
         "Challenges completed": {
             "challenges_completed_20": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/a4f95406c9896dc3bf705eb75d5f309624f74d9a.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/17dc4dc504c775e0c94109cd7c1bf1e29d28e425.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/79a83670258c31b452c247daf0c5726745eb6444.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/1081d29e8d12b78038200d4ca95dc8004d17ac3c.jpg"
             },
             "challenges_completed_40": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/8bda6963502dd0d5c5acc2bac29c8c63a1da5d47.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/098460d8b3e0b0199c29057380a72c145b0c588e.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/8bd665aaa88aecc9c94f9539ab0316d564818dcd.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/692c02b57655baeb62f5cbaaad9792de66a3c817.jpg"
             },
             "challenges_completed_60": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/2f144acea729e4af08a72ae3d3210e27d39b81f5.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/6e146f1fca694fe64b94cd37431c478fd59238f0.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/27c7f45e7e49272c6572e87875f8d06bea1d3436.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/7177ca0a2e3b3befc530aeb6f0b9478ab045ebf2.jpg"
             },
             "challenges_completed_80": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/661dc5748656d45575a7a147d4f941fc34bf662a.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/a804e1ad62f13a9ae6757a499d29f8ecb0558be3.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/25052dd22f6f7ca4e42506d428109445c14edf53.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/75bcfbe6178b65a3ca516f0ce9fe7929aeeccbde.jpg"
             },
             "challenges_completed_100": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/82a286bbc52e356c91e3fbccd700aa27200fb0a4.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/f4523243ba4d334b19cc977cb07c0a7a992ff9dd.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/e0ce2d82d119b691704496351cda73b5156b789d.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/6f55f1ebc95b890d1bc38f7319d13e24440928c4.jpg"
             }
         },
         "Go through flaming hoops": {
             "drive_trough_flaming_hoops_20": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/01fc4f2a4b105365a483116bfd8d1ca5c70b4341.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/021bc696f4fa3a6266f7696aa8fd7cf1100691b4.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/1cb588bce1932e8551ecc0c269823b87b62145ce.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/0865dd6f1f0320d5eea29921295e044220215ecf.jpg"
             },
             "drive_trough_flaming_hoops_40": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/c1aeb1cb58f54244a4a632e2a49d8a9f4bdd3772.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/1cb8ad48069622d7c362e632c66d8fb7ed9bb2fe.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/e6e9377ddd0d9395c972a905a8f085bbe098b76e.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/63a6238f6c4b38285b8db22101d7f172be6d8675.jpg"
             },
             "drive_trough_flaming_hoops_60": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/47c43264fa18281c7d049a54e12632e2bc73f0b4.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/dfbe2c44a47933767935ac405ac1d774a3644be5.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/5aae26ce1ff6caaf9ca37c25fee60b8d1b88db0c.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/d3b7c6210f0e4dbee434e012533f735b4651dbfe.jpg"
             },
             "drive_trough_flaming_hoops_80": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/114cafd1428e2ad94d23ccfa8571eadcaf1da7c8.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/ead290f791d377805d0affd3a3fb5d48981464fc.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/1a2c96cf84189838cb5552a1006ef38332d412a3.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/8449c35c54f4d5177466df42f2247a7f52e24d4b.jpg"
             },
             "drive_trough_flaming_hoops_100": {
-                "icon_unlocked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/255b956f2e3f1210277d7d4eb8f9247dbabab614.jpg",
-                "icon_locked": "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2701080/40f634193691eb2e79ac165fe065684e28bfcc83.jpg"
+                "icon_unlocked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/5e9036c57db623b1be497698c376770b13b64e61.jpg",
+                "icon_locked": "https://shared.fastly.steamstatic.com/community_assets/images/apps/2701080/6295ef2a9a2f4a09cf0d1e41febd89fcb11ebc22.jpg"
             }
         }
     }
